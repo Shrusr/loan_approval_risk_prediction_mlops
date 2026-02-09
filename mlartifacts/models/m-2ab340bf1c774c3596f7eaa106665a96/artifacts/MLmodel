@@ -1,0 +1,23 @@
+artifact_path: file:C:\Users\shruthi.ramamurthy\Downloads\loan-approval_risk_prediction_mlops\mlartifacts/models/m-2ab340bf1c774c3596f7eaa106665a96/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-2ab340bf1c774c3596f7eaa106665a96
+model_size_bytes: 865
+model_uuid: m-2ab340bf1c774c3596f7eaa106665a96
+prompts: null
+run_id: 2096d1c239044d97bc9c3c5a8daad5cd
+utc_time_created: '2026-02-09 11:02:05.443742'

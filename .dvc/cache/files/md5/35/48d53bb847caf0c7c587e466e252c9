@@ -1,0 +1,5 @@
+applicant_id,total_apps_120d,avg_loan_150d,rejected_90d,high_risk
+A004,1,40000.0,0,0
+A003,2,85000.0,2,1
+A002,2,27500.0,0,0
+A007,1,100000.0,1,1

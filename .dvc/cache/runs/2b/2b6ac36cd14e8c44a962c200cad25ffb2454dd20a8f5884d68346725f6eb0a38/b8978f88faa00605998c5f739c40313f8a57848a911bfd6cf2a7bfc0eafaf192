@@ -1,0 +1,27 @@
+cmd: python -m src.build_offline_features
+deps:
+- path: data/applications.csv
+  hash: md5
+  md5: ae7affc798e21278b4483525a907c453
+  size: 588
+- path: data/labels.csv
+  hash: md5
+  md5: 4fbc8b95613ff179876d9dbf4658c26e
+  size: 73
+- path: params.yaml
+  hash: md5
+  md5: 95a4abf93b4e66ad75c665161bcefcbc
+  size: 447
+- path: src/build_offline_features.py
+  hash: md5
+  md5: f6f88714a7637d3660b43b6bda3b9b72
+  size: 953
+- path: src/data_utils.py
+  hash: md5
+  md5: 47ec5a699b9e7a23cec3c2881c9319d4
+  size: 4241
+outs:
+- path: feature_store/offline/offline_features.csv
+  hash: md5
+  md5: 9d3ee2d29e1a8d08aff83aa0d709689b
+  size: 208

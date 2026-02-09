@@ -1,0 +1,23 @@
+cmd: python -m src.split_data
+deps:
+- path: feature_store/offline/offline_features.csv
+  hash: md5
+  md5: 9d3ee2d29e1a8d08aff83aa0d709689b
+  size: 208
+- path: params.yaml
+  hash: md5
+  md5: 95a4abf93b4e66ad75c665161bcefcbc
+  size: 447
+- path: src/split_data.py
+  hash: md5
+  md5: df01fb8f16eff3d4b7bdaa9fd92f9add
+  size: 951
+outs:
+- path: data/processed/test.csv
+  hash: md5
+  md5: ee39f201005b86fa10480dadabc226b9
+  size: 127
+- path: data/processed/train.csv
+  hash: md5
+  md5: 3548d53bb847caf0c7c587e466e252c9
+  size: 148

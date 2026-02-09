@@ -1,0 +1,27 @@
+cmd: python -m src.build_online_store
+deps:
+- path: data/applications.csv
+  hash: md5
+  md5: ae7affc798e21278b4483525a907c453
+  size: 588
+- path: data/live_applications.csv
+  hash: md5
+  md5: 00258b87f4bc7d69ebf98020ca2a263b
+  size: 263
+- path: params.yaml
+  hash: md5
+  md5: 95a4abf93b4e66ad75c665161bcefcbc
+  size: 447
+- path: src/build_online_store.py
+  hash: md5
+  md5: 86a04a4a478979377570c2c372ca73a9
+  size: 1887
+- path: src/data_utils.py
+  hash: md5
+  md5: 47ec5a699b9e7a23cec3c2881c9319d4
+  size: 4241
+outs:
+- path: feature_store/online/feature_store.db
+  hash: md5
+  md5: 21cd04b4bf3314ea255e57bd105922dd
+  size: 12288
