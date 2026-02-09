@@ -18,6 +18,8 @@ CREATE TABLE IF NOT EXISTS features (
 def upsert_features(conn, df: pd.DataFrame):
     df = df.copy()
     cols = ["applicant_id","total_apps_120d","avg_loan_150d","rejected_90d","feature_timestamp"]
+    # Convert pandas Timestamp to string (ISO format) 
+    if "feature_timestamp" in df.columns: df["feature_timestamp"] = pd.to_datetime(df["feature_timestamp"]).astype(str)
     df = df[cols]
     placeholders = ",".join(["?"] * len(cols))
     sql = f"""
