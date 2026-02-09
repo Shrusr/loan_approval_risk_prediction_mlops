@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+joblib
+dvc
+mlflow
+python-dateutil
+PyYAML
